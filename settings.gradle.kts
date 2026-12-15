@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "BokehCameraApp"
 include(":app")
+
