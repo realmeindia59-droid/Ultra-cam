@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.BokehCameraApp" parent="Theme.Material3.Dark.NoActionBar" />
+</resources>
